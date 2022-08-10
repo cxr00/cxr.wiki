@@ -16,12 +16,16 @@ SNR contains two extensions of note beyond the original paper, being the `Prism`
 
 # cxr.state
 
-## cxr.state.state
+## StateManagers and References
 
-The driver of state-based functionality resides in `cxr.state.state` in the form of StateManager objects. StateManagers abstract away the process of defining and adhering to event-driven states. They utilize `qoid.py` for basic serialization, with help from the StateData class which enables distinction between serializable and nonserializable attributes. Components within the `thinktank` module demonstrate effective use of its features for definition and serialization, such as the [neuron module](https://github.com/cxr00/cxr/blob/master/thinktank/components/neuron.py).
+The driver of state-based functionality resides in `cxr.state.state` in the form of `StateManager` objects. `StateManagers` abstract away the process of defining and adhering to event-driven states. They utilize `qoid.py` for basic serialization, with help from the `StateData` class which enables distinction between serializable and nonserializable attributes. Components within the `thinktank` module demonstrate effective use of its features for definition and serialization, such as the [neuron module](https://github.com/cxr00/cxr/blob/master/thinktank/components/neuron.py).
 
-The StateManagerReference class controls access to a singular DAG (directed acyclic graph) which represents the file system that organizes StateManagers for access and serialization. But rather than repeating what's been said elsewhere, I'll simply advise you to view the [\_\_main\_\_ module](https://github.com/cxr00/cxr/blob/master/thinktank/__main__.py) in `thinktank` as well as the [readme for state.py](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/state.md).
+The `StateManagerReference` class controls access to a singular DAG (directed acyclic graph) which represents the file system that organizes `StateManagers` for access and serialization. But rather than repeating what's been said elsewhere, I'll simply advise you to view the [\_\_main\_\_ module](https://github.com/cxr00/cxr/blob/master/thinktank/__main__.py) in `thinktank` as well as the [readme for state.py](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/state.md).
 
-## cxr.state.qoid
+## Qoid
 
-Qoid is a simple markup language used for serialization of StateManager objects. If you plan on implementing functions which directly modify serialized StateManagers, then please review [the readme for qoid.py](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/qoid.md). Note that while Qoid includes support for entire folders via the `Register` class, it is _not utilized_ by StateManagerReference.
+Qoid is a simple markup language used for serialization of `StateManager` objects. If you plan on implementing functions which directly modify serialized `StateManagers`, then please review [the readme for qoid.py](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/qoid.md). Note that while Qoid includes support for entire folders via the `Register` class, it is _not utilized_ by `StateManagerReference`.
+
+## DAG
+
+`dag.py` merely contains an implementation of a **directed acyclic graph**. All you really need to know is that its behavior is identical to that of a file folder, and it is implemented in `cxr.state.state` by the `CXRNode` class, which is only interacted with through `StateManagerReference`. But if you are really curious, check out [the associated readme](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/dag.md).
