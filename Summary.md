@@ -29,9 +29,3 @@ Qoid is a simple markup language used for serialization of `StateManager` object
 ## DAG
 
 `dag.py` merely contains an implementation of a **directed acyclic graph**. All you really need to know is that its behavior is identical to that of a file folder, and it is implemented in `cxr.state.state` by the `CXRNode` class, which is only interacted with through `StateManagerReference`. But if you are really curious, check out [the associated readme](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/dag.md).
-
-# cxr.spectrum8
-
-From the ashes of [Project Arthur](https://www.youtube.com/watch?v=fOqBq4ULkB0), and the namesake of my old cellular automata painter comes a simple sandbox for a lerping CA. Rather than merely showing whether a cell is on or off, it uses a number of previous board states and a lerp sequence to show more relativistic changes.
-
-If you want to mess around with it yourself, all you need to do is tinker with the parameters in the `main` function of `__main__.py`. `color`, `l`, `w`, `d`, `lerp`, `code`, and `FPS` can all be adjusted. Bear in mind that `lerp` must have a length *at least* equal to `d`.
