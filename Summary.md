@@ -29,3 +29,7 @@ Qoid is a simple markup language used for serialization of `StateManager` object
 ## DAG
 
 `dag.py` merely contains an implementation of a **directed acyclic graph**. All you really need to know is that its behavior is identical to that of a file folder, and it is implemented in `cxr.state.state` by the `CXRNode` class, which is only interacted with through `StateManagerReference`. But if you are really curious, check out [the associated readme](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/dag.md).
+
+# cxr.sociomathematics
+
+The motivation and function of sociomathematics (and its current offering `clq.py`) is too difficult to summarise - just look at [sociomathematics.md](https://github.com/cxr00/cxr/blob/master/cxr/sociomathematics/sociomathematics.md) followed by [clq.md](https://github.com/cxr00/cxr/blob/master/cxr/sociomathematics/readme/clq.md) if you want to dive into the subject.
