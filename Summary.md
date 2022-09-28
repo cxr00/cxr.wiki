@@ -32,4 +32,8 @@ Qoid is a simple markup language used for serialization of `StateManager` object
 
 # cxr.sociomathematics
 
-The motivation and function of sociomathematics (and its current offering `clq.py`) is too difficult to summarise - just look at [sociomathematics.md](https://github.com/cxr00/cxr/blob/master/cxr/sociomathematics/sociomathematics.md) followed by [clq.md](https://github.com/cxr00/cxr/blob/master/cxr/sociomathematics/readme/clq.md) if you want to dive into the subject.
+The motivation and function of sociomathematics (and its current offering `clq.py`) is too difficult to summarise - just look at [sociomathematics.md](https://github.com/cxr00/cxr/blob/master/cxr/sociomathematics/sociomathematics.md) followed by [clq.md](https://github.com/cxr00/cxr/blob/master/cxr/sociomathematics/readme/clq.md) if you want to dive into the topic of socioarithmetic.
+
+## cla
+
+If you get a grasp of socioarithmetic, you can use `cxr.sociomathematics.cla.py` for **Command-line arithmetic**. Simply type an arithmetical statement such as `012d + -21p / 0d` and it will be evaluated. Note that this module performs operations consecutively (ie with left associativity) since there is no distributivity and it's easier to script without parenthetical support.
