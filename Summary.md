@@ -20,7 +20,7 @@ SNR contains two extensions of note beyond the original paper, being the `Prism`
 
 The driver of state-based functionality resides in `cxr.state.state` in the form of `StateManager` objects. `StateManagers` abstract away the process of defining and adhering to event-driven states. They utilize `qoid.py` for basic serialization, with help from the `StateData` class which enables distinction between serializable and nonserializable attributes. Components within the `thinktank` module demonstrate effective use of its features for definition and serialization, such as the [neuron module](https://github.com/cxr00/cxr/blob/master/thinktank/components/neuron.py).
 
-The `StateManagerReference` class controls access to a singular DAG (directed acyclic graph) which represents the file system that organizes `StateManagers` for access and serialization. But rather than repeating what's been said elsewhere, I'll simply advise you to view the [\_\_main\_\_ module](https://github.com/cxr00/cxr/blob/master/thinktank/__main__.py) in `thinktank` as well as the [readme for state.py](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/state.md).
+The `StateManagerReference` class controls access to a singular DAG (directed acyclic graph) which represents the file system that organizes `StateManagers` for access and serialization. But rather than repeating what's been said elsewhere, I'll simply advise you to view the [\_\_main\_\_ module](https://github.com/cxr00/ThinkTank/blob/master/thinktank/__main__.py) in my ThinkTank repo as well as the [readme for state.py](https://github.com/cxr00/cxr/blob/master/cxr/state/readme/state.md).
 
 ## Qoid
 
